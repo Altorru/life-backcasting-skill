@@ -34,12 +34,12 @@ You can also copy the [`life-backcasting` folder](skills/life-backcasting/) into
 
 ### Web clients
 
-Download the repository ZIP from **Code → Download ZIP** and extract it. Use the `skills/life-backcasting/` folder inside. If your client asks for a ZIP, compress that folder with its `SKILL.md` inside.
+**[Download the import ZIP (v1.0.0)](https://github.com/Altorru/life-backcasting-skill/releases/download/v1.0.0/life-backcasting-v1.0.0.zip)** and upload it from your client's Skills interface. The archive contains the `life-backcasting` skill folder and its MIT license.
 
 | Client | Import |
 | --- | --- |
-| [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Open **Customize → Skills** and upload the skill ZIP. |
-| [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | Open **Skills** and upload the skill if your plan and workspace allow it. |
+| [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Open **Plugins → Add → Upload plugin** and select the skill ZIP. If your sidebar shows **Customize**, use **Customize → Skills → Upload a skill**. |
+| [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | Open **Plugins → Skills → Add → Upload from your computer** if your plan and workspace allow it. |
 | [Gemini](https://support.google.com/gemini/answer/17094296?hl=en) | Open **Customize → Skills** and import the file, folder or skill ZIP. |
 
 If your chat app has no skill importer, paste the Markdown body of [`SKILL.md`](skills/life-backcasting/SKILL.md) into a new conversation and ask it to begin the interview. The install paths above follow the clients' documentation. This release has been checked against the [Agent Skills format](https://agentskills.io/specification). Live conversations across clients have yet to be verified.
@@ -51,7 +51,7 @@ Try asking **“Help me work backward from a future career I'd like to have.”*
 Life Backcasting est un skill de rétroplanning personnel et professionnel. Il commence par te demander ton âge, puis ce que tu veux changer. Il te propose un horizon que tu peux valider ou ajuster. Une fois la vision définie, il remonte avec toi de palier en palier jusqu'à aujourd'hui et propose trois actions pour les 90 prochains jours.
 
 - **Claude Code, Codex ou Antigravity CLI** — Lance la [commande d'installation](#terminal-clients), puis sélectionne ton client.
-- **Claude, ChatGPT ou Gemini web** — Suis le [guide d'import](#web-clients) selon les options proposées par ton compte. Tu peux aussi coller le corps du [`SKILL.md`](skills/life-backcasting/SKILL.md) dans une nouvelle conversation.
+- **Claude, ChatGPT ou Gemini web** — [Télécharge le ZIP v1.0.0](https://github.com/Altorru/life-backcasting-skill/releases/download/v1.0.0/life-backcasting-v1.0.0.zip), puis suis le [guide d'import](#web-clients) selon les options proposées par ton compte. Tu peux aussi coller le corps du [`SKILL.md`](skills/life-backcasting/SKILL.md) dans une nouvelle conversation.
 
 Pour commencer, demande **« Aide-moi à clarifier ma prochaine étape professionnelle et à remonter depuis le résultat que je vise. »**
 
