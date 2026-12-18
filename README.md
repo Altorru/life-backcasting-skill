@@ -4,6 +4,10 @@ Turn a future you want into a plan you can start. Life Backcasting is an open-so
 
 **[Guide en français](#guide-en-français)** · **[Read the skill](skills/life-backcasting/SKILL.md)** · **[MIT license](LICENSE)**
 
+[skills.sh](https://www.skills.sh/altorru/life-backcasting-skill/life-backcasting) · [Skills Directory](https://www.skillsdirectory.com/skills/altorru-life-backcasting)
+
+[![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/altorru-life-backcasting/badge)](https://www.skillsdirectory.com/skills/altorru-life-backcasting)
+
 ## What the interview looks like
 
 The skill opens by asking your age, then asks what you want to change. It proposes a timeframe, explains its reasoning, and lets you adjust it. Once you agree on the destination, it works backward one milestone at a time.
